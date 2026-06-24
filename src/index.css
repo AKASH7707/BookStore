@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@import "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+#section1{
+  background-image: url(https://bookstore-july25-green.vercel.app/bg.jpg);
+  height: 60vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+
+   
+}
+
+#auth {
+  background-image: url(https://bookstore-july25-green.vercel.app/bg.jpg);
+  background-size: cover;
+  background-position: center;
+}
